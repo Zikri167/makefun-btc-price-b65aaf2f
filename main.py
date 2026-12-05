@@ -1,9 +1,9 @@
 import os
 
 TEXT = (
-    "BTC/USDT close 00:00 UTC 7 Dec 2026: $44,688. "
-    "The double-tested 40833 low, 3.8B of liquidations and the debunked scare "
-    "fuel weekend short-covering to the 38.2% flush-leg retracement."
+    "Binance BTC/USDT close 00:00 UTC 7 Dec 2026: $44,688. "
+    "40833 low held twice, 3.8B liquidated, scare debunked: "
+    "weekend short-covering caps at 38.2% retracement supply."
 )
 
 
